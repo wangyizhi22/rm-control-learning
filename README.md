@@ -4,7 +4,7 @@
 
 **当前进度 · FreeRTOS 已学到互斥锁**
 
-[按问题阅读](freertos/README.md)　·　[36 页 PDF](freertos/FreeRTOS-notes.pdf)　·　[我的实验复盘](freertos/learning-log.md)　·　[勘误与查证](freertos/07-review.md)
+[220 页图文合订版](https://raw.githubusercontent.com/wangyizhi22/rm-control-learning/main/freertos/FreeRTOS-complete.pdf)　·　[看图复习](freertos/gallery.md)　·　[比喻索引](freertos/recall.md)　·　[按问题阅读](freertos/README.md)　·　[我的实验复盘](freertos/learning-log.md)　·　[勘误与查证](freertos/07-review.md)
 
 ### 我在开发板上遇到的三个问题
 
@@ -24,7 +24,7 @@
 | [`hal/`](hal/) | CubeMX + HAL 库外设练习，一个功能一个工程：GPIO、按键消抖、自写延时、PWM 呼吸灯、SPI、I2C、ADC 定时器触发 / 规则通道转换等。附带 `_模板/`（EIDE 工程的初始化脚本和配置模板） |
 | [`balance-car/`](balance-car/) | 平衡小车主项目（HAL 版）。含编码器测速、PWM 调速、电池 ADC 采集、串口通信、PID 等模块，以及[烧录说明](balance-car/烧录说明.md)和[学习路线图](balance-car/学习路线图.md) |
 | [`mpu6050control/`](mpu6050control/) | 单电机闭环与姿态控制实验，配合串口调试 |
-| [`freertos/`](freertos/) | 从任务调度到互斥锁，含学习日志、34 个问题与复盘、6 张原创图解和 PDF |
+| [`freertos/`](freertos/) | 147 页原笔记与章末解析、54 张课程截图索引、十图精读、34 个实验问题和学习日志 |
 
 ### `balance-car/` 内部结构
 
@@ -87,4 +87,4 @@ gcc 冒泡排序.c -o 冒泡排序 && ./冒泡排序
 
 早期 HAL 工程按各自的构建说明获取依赖，部分目录需要用 CubeMX 重新生成驱动。已有的 `mpu6050control/Drivers/` 保留了该工程的厂商文件，使用时请遵循相应许可。
 
-FreeRTOS 目录仅收录个人笔记和图解。课程出处、内核版本和芯片手册见[资料入口](freertos/07-review.md)，未附原课程视频、讲义、示例工程或板上固件。
+FreeRTOS 合订版保留原笔记中的课堂截图、比喻和视频时间码，补充个人实验复盘与勘误。课程作者为铁头山羊，详见[出处与技术资料](freertos/07-review.md)。未上传 FreeRTOS 课程工程、驱动、固件或视频文件。

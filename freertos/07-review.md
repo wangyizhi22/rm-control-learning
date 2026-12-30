@@ -81,6 +81,6 @@
 
 ### 参考资料
 
-- [铁头山羊 FreeRTOS 教程](https://www.bilibili.com/video/BV1KSLc6XEEt) 与个人旧版 147 页笔记。本文是按个人疑问重写的复盘，不附视频截图、旧 PDF 和教材压缩包。
+- [铁头山羊 FreeRTOS 教程](https://www.bilibili.com/video/BV1KSLc6XEEt) 与原版 147 页学习笔记。合订版按章保留原页，补充解析和实验复盘。原页视频截图与引文的出处见各页标注。
 - [FreeRTOS Kernel V11.1.0](https://github.com/FreeRTOS/FreeRTOS-Kernel/tree/V11.1.0) · [队列与互斥](https://github.com/FreeRTOS/FreeRTOS-Kernel/blob/V11.1.0/queue.c) · [事件组](https://github.com/FreeRTOS/FreeRTOS-Kernel/blob/V11.1.0/event_groups.c) · [软件定时器](https://github.com/FreeRTOS/FreeRTOS-Kernel/blob/V11.1.0/timers.c) · [heap_4](https://github.com/FreeRTOS/FreeRTOS-Kernel/blob/V11.1.0/portable/MemMang/heap_4.c) · [Cortex-M3 移植](https://github.com/FreeRTOS/FreeRTOS-Kernel/blob/V11.1.0/portable/GCC/ARM_CM3/port.c)
 - [ST RM0008 参考手册](https://www.st.com/resource/en/reference_manual/cd00171190.pdf) 的 RCC、ADC 和 TIM 章节 · [STM32F1 HAL 的 ADC 扩展定义](https://github.com/STMicroelectronics/stm32f1xx-hal-driver/blob/master/Inc/stm32f1xx_hal_adc_ex.h)
