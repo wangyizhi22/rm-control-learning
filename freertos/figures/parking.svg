@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 244" width="960" height="244" role="img"><title>停车场剩余车位</title>
+<rect x="0" y="0" width="960" height="244" rx="14" fill="#F2F6F8"/>
+<text x="30" y="42" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="start" fill="#13334B">剩余车位</text>
+<path d="M170 34 L919 34" fill="none" stroke="#087969" stroke-width="3"/>
+<path d="M913 27l12 7 -12 7Z" fill="#087969"/>
+<rect x="28" y="71" width="29" height="50" rx="4" fill="#087969"/>
+<rect x="64" y="71" width="29" height="50" rx="4" fill="#087969"/>
+<rect x="100" y="71" width="29" height="50" rx="4" fill="#087969"/>
+<text x="79" y="162" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#087969">3</text>
+<text x="79" y="207" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#13334B">初始</text>
+<rect x="158" y="71" width="29" height="50" rx="4" fill="#087969"/>
+<rect x="194" y="71" width="29" height="50" rx="4" fill="#087969"/>
+<rect x="230" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<text x="209" y="162" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#087969">2</text>
+<text x="209" y="207" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#13334B">A 入场</text>
+<rect x="288" y="71" width="29" height="50" rx="4" fill="#087969"/>
+<rect x="324" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<rect x="360" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<text x="339" y="162" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#087969">1</text>
+<text x="339" y="207" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#13334B">B 入场</text>
+<rect x="418" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<rect x="454" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<rect x="490" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<text x="469" y="162" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#AC481D">0</text>
+<text x="469" y="207" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#13334B">C 入场</text>
+<rect x="548" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<rect x="584" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<rect x="620" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<text x="599" y="162" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#AC481D">0</text>
+<text x="599" y="207" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#AC481D">D 等待</text>
+<rect x="678" y="71" width="29" height="50" rx="4" fill="#087969"/>
+<rect x="714" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<rect x="750" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<text x="729" y="162" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#087969">1</text>
+<text x="729" y="207" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#13334B">B 出场</text>
+<rect x="808" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<rect x="844" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<rect x="880" y="71" width="29" height="50" rx="4" fill="#D0DFE7"/>
+<text x="859" y="162" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="30" font-weight="700" text-anchor="middle" fill="#AC481D">0</text>
+<text x="859" y="207" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#13334B">D 入场</text>
+</svg>

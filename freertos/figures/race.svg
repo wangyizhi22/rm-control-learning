@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 272" width="960" height="272" role="img"><title>两次自增丢失一次的可能时序</title>
+<rect x="0" y="0" width="960" height="272" rx="14" fill="#F2F6F8"/>
+<text x="34" y="43" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087969">时间</text>
+<path d="M112 35 L916 35" fill="none" stroke="#087969" stroke-width="3"/>
+<path d="M910 28l12 7 -12 7Z" fill="#087969"/>
+<text x="65" y="107" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#13334B">任务 A</text>
+<rect x="128" y="64" width="794" height="64" rx="7" fill="#E2EBF2"/>
+<text x="65" y="191" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#13334B">任务 B</text>
+<rect x="128" y="148" width="794" height="64" rx="7" fill="#E2EBF2"/>
+<rect x="128" y="64" width="191" height="64" rx="7" fill="#087969"/>
+<text x="223" y="106" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="white">读到 41</text>
+<rect x="329" y="148" width="191" height="64" rx="7" fill="#13334B"/>
+<text x="424" y="190" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="white">读到 41</text>
+<rect x="530" y="148" width="191" height="64" rx="7" fill="#13334B"/>
+<text x="625" y="190" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="white">写回 42</text>
+<rect x="731" y="64" width="191" height="64" rx="7" fill="#FFE7D7"/>
+<text x="826" y="106" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#AC481D">写回 42</text>
+<text x="530" y="249" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#AC481D">预期 43     /     最后一次写回仍是 42</text>
+</svg>

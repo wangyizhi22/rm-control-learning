@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 292" width="960" height="292" role="img"><title>相同的重绘位与三种面板状态</title>
+<rect x="0" y="0" width="960" height="292" rx="14" fill="#F2F6F8"/>
+<text x="161" y="41" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#13334B">cursorPos = -1</text>
+<rect x="35" y="61" width="252" height="153" rx="8" fill="#DAE4EB"/>
+<rect x="35" y="61" width="252" height="49" rx="7" fill="#13334B"/>
+<text x="161" y="95" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="white">Generator</text>
+<text x="161" y="146" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#13334B">OFF</text>
+<text x="161" y="193" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#13334B">1 kHz</text>
+<text x="161" y="260" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#087969">初次全屏刷新</text>
+<path d="M298 139 L337 139" fill="none" stroke="#087969" stroke-width="3"/>
+<path d="M331 132l12 7 -12 7Z" fill="#087969"/>
+<text x="480" y="41" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#13334B">cursorPos = 0</text>
+<rect x="354" y="61" width="252" height="153" rx="8" fill="#DAE4EB"/>
+<rect x="354" y="61" width="252" height="49" rx="7" fill="#13334B"/>
+<text x="480" y="95" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="white">Generator</text>
+<rect x="361" y="115" width="238" height="44" rx="4" fill="#79E8D5"/>
+<text x="480" y="146" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#13334B">OFF</text>
+<text x="480" y="193" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#13334B">1 kHz</text>
+<text x="480" y="260" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#087969">KEY4  ·  bit 2</text>
+<path d="M617 139 L656 139" fill="none" stroke="#087969" stroke-width="3"/>
+<path d="M650 132l12 7 -12 7Z" fill="#087969"/>
+<text x="799" y="41" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#13334B">cursorPos = 1</text>
+<rect x="673" y="61" width="252" height="153" rx="8" fill="#DAE4EB"/>
+<rect x="673" y="61" width="252" height="49" rx="7" fill="#13334B"/>
+<text x="799" y="95" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="white">Generator</text>
+<rect x="680" y="162" width="238" height="44" rx="4" fill="#79E8D5"/>
+<text x="799" y="146" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#13334B">OFF</text>
+<text x="799" y="193" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#13334B">1 kHz</text>
+<text x="799" y="260" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#087969">KEY4  ·  bit 2</text>
+</svg>

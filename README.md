@@ -1,11 +1,18 @@
-# STM32 学习记录
+# RM 电控组学习
 
-从 C 语言基础到 STM32 平衡小车的个人学习记录。硬件是 **STM32F103C8T6**（蓝药丸最小系统板），
-开发环境是 **macOS + VS Code（EIDE / PlatformIO）+ ARM GCC + J-Link**。
+我从 STM32 点灯、编码器测速和平衡小车开始学电控，最近在 FreeRTOS 上练习任务协作和共享资源保护。这里按学习阶段保留自己的实验、问题和验证记录。
 
-这个仓库只放我自己写和改的代码与文档，用来留档学习轨迹，也欢迎后来的自学者参考。
+**当前进度 · FreeRTOS 已学到互斥锁**
 
----
+[按问题阅读](freertos/README.md)　·　[36 页 PDF](freertos/FreeRTOS-notes.pdf)　·　[我的实验复盘](freertos/learning-log.md)　·　[勘误与查证](freertos/07-review.md)
+
+### 我在开发板上遇到的三个问题
+
+- [按键切换了光标，为什么发送的却是同一个事件位？](freertos/05-events.md)
+- [串口能显示文字，为什么队列仍可能读越界？](freertos/03-queues.md)
+- [两个任务都做了一百万次自增，结果为什么还可能不到两百万？](freertos/06-mutex.md)
+
+早期外设和平衡车使用 STM32F103C8T6、macOS、VS Code 和 ARM GCC。FreeRTOS 阶段使用 STM32F103RC 学习板、Ubuntu 和 STM32CubeIDE。两个阶段的时钟、引脚和工具配置分开记录。
 
 ## 目录结构
 
@@ -16,6 +23,8 @@
 | [`register-blink/`](register-blink/) | 裸机寄存器版点灯。不依赖 HAL，直接操作寄存器，用来理解「点灯到底发生了什么」 |
 | [`hal/`](hal/) | CubeMX + HAL 库外设练习，一个功能一个工程：GPIO、按键消抖、自写延时、PWM 呼吸灯、SPI、I2C、ADC 定时器触发 / 规则通道转换等。附带 `_模板/`（EIDE 工程的初始化脚本和配置模板） |
 | [`balance-car/`](balance-car/) | 平衡小车主项目（HAL 版）。含编码器测速、PWM 调速、电池 ADC 采集、串口通信、PID 等模块，以及[烧录说明](balance-car/烧录说明.md)和[学习路线图](balance-car/学习路线图.md) |
+| [`mpu6050control/`](mpu6050control/) | 单电机闭环与姿态控制实验，配合串口调试 |
+| [`freertos/`](freertos/) | 从任务调度到互斥锁，含学习日志、34 个问题与复盘、6 张原创图解和 PDF |
 
 ### `balance-car/` 内部结构
 
@@ -50,6 +59,8 @@ balance-car/
 - [x] 倒立摆串级 PID
 - [x] 速度环
 - [x] 遥控器
+- [x] FreeRTOS 主线：任务调度、内存、信号量、队列、软件定时器、事件组与互斥锁
+- [ ] 后续仪器实验与电控复测，按实际完成情况补记
 
 ---
 
@@ -72,19 +83,8 @@ gcc 冒泡排序.c -o 冒泡排序 && ./冒泡排序
 
 ---
 
-## 关于 `Drivers/` 目录
+## 仓库范围
 
-这个仓库**不包含** `Drivers/`（ST 官方的 HAL 驱动和 CMSIS 库），原因有两个：
+早期 HAL 工程按各自的构建说明获取依赖，部分目录需要用 CubeMX 重新生成驱动。已有的 `mpu6050control/Drivers/` 保留了该工程的厂商文件，使用时请遵循相应许可。
 
-1. 它是厂商代码，不是我的学习内容，而且每份 60MB 以上，多个工程里完全重复；
-2. 它可以随时重新获取——CubeMX 重新生成一下就有，PlatformIO 的 `framework = stm32cube` 也会自动下载。
-
-所以 clone 下来想编译的话，先用 CubeMX 打开 `.ioc` 生成一遍即可。
-
----
-
-## 声明
-
-本仓库仅包含本人学习过程中编写和修改的代码与文档，
-**不包含**任何课程课件、视频、配套资料压缩包或厂商库源码。
-课程内容仅作个人学习参考。
+FreeRTOS 目录仅收录个人笔记和图解。课程出处、内核版本和芯片手册见[资料入口](freertos/07-review.md)，未附原课程视频、讲义、示例工程或板上固件。

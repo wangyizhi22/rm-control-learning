@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 262" width="960" height="262" role="img"><title>优先级继承的效果，示意图不按实际比例</title>
+<rect x="0" y="0" width="960" height="262" rx="14" fill="#F2F6F8"/>
+<text x="90" y="108" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#13334B">无继承</text>
+<rect x="180" y="66" width="117" height="66" rx="6" fill="#087969"/>
+<text x="238.5" y="108" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="white">L 持锁</text>
+<rect x="302" y="66" width="125" height="66" rx="6" fill="#FFE7D7"/>
+<text x="364.5" y="108" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#AC481D">H 等锁</text>
+<rect x="432" y="66" width="211" height="66" rx="6" fill="#E2EBF3"/>
+<text x="537.5" y="108" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#13334B">M 运行</text>
+<rect x="648" y="66" width="168" height="66" rx="6" fill="#087969"/>
+<text x="732.0" y="108" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="white">L 完成释放</text>
+<rect x="821" y="66" width="127" height="66" rx="6" fill="#13334B"/>
+<text x="884.5" y="108" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="white">H 获锁</text>
+<text x="90" y="202" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="23" font-weight="700" text-anchor="middle" fill="#13334B">有继承</text>
+<rect x="180" y="160" width="117" height="66" rx="6" fill="#087969"/>
+<text x="238.5" y="202" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="white">L 持锁</text>
+<rect x="302" y="160" width="125" height="66" rx="6" fill="#FFE7D7"/>
+<text x="364.5" y="202" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#AC481D">H 等锁</text>
+<rect x="432" y="160" width="168" height="66" rx="6" fill="#087969"/>
+<text x="516.0" y="202" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="white">L 提升后释放</text>
+<rect x="605" y="160" width="127" height="66" rx="6" fill="#13334B"/>
+<text x="668.5" y="202" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="white">H 获锁</text>
+<rect x="737" y="160" width="211" height="66" rx="6" fill="#E2EBF3"/>
+<text x="842.5" y="202" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="700" text-anchor="middle" fill="#13334B">M 运行</text>
+<text x="38" y="39" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="start" fill="#087969">先后顺序</text>
+<path d="M168 31 L931 31" fill="none" stroke="#087969" stroke-width="3"/>
+<path d="M925 24l12 7 -12 7Z" fill="#087969"/>
+</svg>

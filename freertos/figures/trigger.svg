@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 258" width="960" height="258" role="img"><title>从硬件触发到界面刷新</title>
+<rect x="0" y="0" width="960" height="258" rx="14" fill="#F2F6F8"/>
+<rect x="22" y="83" width="201" height="98" rx="10" fill="#D6F1E9"/>
+<text x="122.5" y="122" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#087969">TIM2</text>
+<text x="122.5" y="158" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#087969">更新事件</text>
+<path d="M224 132 L252 132" fill="none" stroke="#087969" stroke-width="3"/>
+<path d="M246 125l12 7 -12 7Z" fill="#087969"/>
+<rect x="260" y="83" width="201" height="98" rx="10" fill="#D6F1E9"/>
+<text x="360.5" y="122" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#087969">ADC1</text>
+<text x="360.5" y="158" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#087969">注入转换</text>
+<path d="M462 132 L490 132" fill="none" stroke="#087969" stroke-width="3"/>
+<path d="M484 125l12 7 -12 7Z" fill="#087969"/>
+<rect x="498" y="83" width="201" height="98" rx="10" fill="#E2EBF3"/>
+<text x="598.5" y="122" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#13334B">CPU / ISR</text>
+<text x="598.5" y="158" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#13334B">读取结果</text>
+<path d="M700 132 L728 132" fill="none" stroke="#087969" stroke-width="3"/>
+<path d="M722 125l12 7 -12 7Z" fill="#087969"/>
+<rect x="736" y="83" width="201" height="98" rx="10" fill="#E2EBF3"/>
+<text x="836.5" y="122" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="25" font-weight="700" text-anchor="middle" fill="#13334B">LCD 任务</text>
+<text x="836.5" y="158" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="21" font-weight="400" text-anchor="middle" fill="#13334B">读取邮箱</text>
+<text x="235" y="52" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#087969">硬件路径</text>
+<text x="716" y="52" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#13334B">软件处理</text>
+<text x="241" y="222" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#AC481D">TRGO</text>
+<text x="479" y="222" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#AC481D">转换完成中断</text>
+<text x="717" y="222" font-family="Noto Sans CJK SC, Microsoft YaHei, PingFang SC, sans-serif" font-size="22" font-weight="700" text-anchor="middle" fill="#AC481D">发布数据</text>
+<path d="M479 16 L479 70" fill="none" stroke="#B3C5CC" stroke-width="2"/>
+</svg>
